@@ -24,5 +24,10 @@ private:
 
 public:
     int start() override;
+
+    std::unique_ptr<I_View> create_view() ;
 };
+
+
+
 #endif //COFFEE_CPP_PROJECT_V1_CONSOLE_VIEW_H

@@ -1,17 +1,18 @@
 #include <iostream>
 
 
+#include "I_View.h"
 
-#include "View/Console_View/Console_view.h"
 int main() {
 
-    Console_view console_view;
-    int stopFlag=1;
-    while (stopFlag) {
-        stopFlag = console_view.start();
+    auto view = create_view();
+
+
+    while (view->start()) {
+
     }
 
-        std::cout << "END" << std::endl;
+    std::cout << "END" << std::endl;
 
     return 0;
 }
@@ -20,6 +21,7 @@ int main() {
 /** TODO
  * - [ ] make SQL BD
  * - [ ] add gui
- * - [ ] create git repo
+ * - [X] create git repo
+ *  - [ ] make dependencies list (like sqlite3-dev)
  * - [X] rewrite main CMakeList.txt
  */

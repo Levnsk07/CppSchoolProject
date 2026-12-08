@@ -89,6 +89,10 @@ void Console_view::showOrder(int ID) {
 
 }
 
+std::unique_ptr<I_View> create_view() {
+    return std::make_unique<Console_view>();
+}
+
 int Console_view::start() {
     printStartMenu();
     std::cout << "Print: ";
